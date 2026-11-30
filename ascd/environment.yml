@@ -1,0 +1,15 @@
+name: ascd
+channels:
+  - dglteam/label/cuXX
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - dgl=1.1.3.cu121
+  - numpy=1.26.4
+  - scipy=1.12.0
+  - pip
+  - pip:
+      - torch==2.1.2
+variables:
+  DGLBACKEND: pytorch

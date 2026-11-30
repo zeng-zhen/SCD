@@ -1,0 +1,26 @@
+{
+  "assist": {
+    "directory": "ASSIST",
+    "nodes": {"stu": 4163, "exer": 17751, "k": 123},
+    "embedding_dim": 123,
+    "degree_cap": {"rcd": 123, "lightgcn": 123}
+  },
+  "junyi": {
+    "directory": "junyi",
+    "nodes": {"stu": 10000, "exer": 835, "k": 835},
+    "embedding_dim": 256,
+    "degree_cap": {"rcd": 123, "lightgcn": 256}
+  },
+  "ednet": {
+    "directory": "EdNet",
+    "nodes": {"stu": 1000, "exer": 11543, "k": 189},
+    "embedding_dim": 189,
+    "degree_cap": {"rcd": 189, "lightgcn": 189}
+  },
+  "nips": {
+    "directory": "NIPS",
+    "nodes": {"stu": 4918, "exer": 948, "k": 86},
+    "embedding_dim": 86,
+    "degree_cap": {"rcd": 86, "lightgcn": 86}
+  }
+}

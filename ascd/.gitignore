@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+/outputs/
+/data/ASSIST/
+/data/junyi/
+/data/EdNet/
+/data/NIPS/
+*.log
+*.pt
